@@ -15,6 +15,7 @@
 
 <svelte:head>
 	<title>SV Koweg Görlitz e.V.</title>
+	<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
 	<meta
 		name="description"
 		content="Wir betreiben Leistungssport mit unserer Homepage und machen sie fit für die Zukunft"
@@ -23,11 +24,11 @@
 
 <div class="flex min-h-screen flex-col bg-background text-foreground">
 	<!-- Navigation -->
-	<header class="sticky top-0 z-50 border-b border-accent/10 bg-white/90 backdrop-blur-md">
+	<!-- <header class="sticky top-0 z-50 border-b border-accent/10 bg-white/90 backdrop-blur-md">
 		<div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-16">
 			<a href="/" class="flex-shrink-0">
 				<img
-					src="/images/logo.svg"
+					src="/images/koweg-logo.png"
 					alt="SV Koweg e.V."
 					class="h-auto w-[80px] sm:w-[100px]"
 				/>
@@ -48,7 +49,7 @@
 				>
 			</div>
 		</div>
-	</header>
+	</header> -->
 
 	<!-- Hero -->
 	<main class="flex-1">
@@ -66,9 +67,9 @@
 				class="relative flex min-h-[70vh] flex-col items-center justify-center px-4 py-24 text-center sm:min-h-[75vh] sm:py-32"
 			>
 				<!-- Logo -->
-				<div class="mb-14 bg-white p-8 shadow-2xl sm:p-10 md:p-12">
+				<div class="mb-14 p-8 sm:p-10 md:p-12">
 					<img
-						src="/images/logo.svg"
+						src="/images/koweg-logo.png"
 						alt="SV Koweg e.V."
 						class="mx-auto h-auto w-[140px] sm:w-[200px] md:w-[260px]"
 					/>
@@ -95,7 +96,7 @@
 				</div>
 
 				<!-- Social Links -->
-				<div class="mt-16 flex items-center gap-6 sm:mt-20">
+				<!-- <div class="mt-16 flex items-center gap-6 sm:mt-20">
 					{#each socialLinks as social}
 						<a
 							href={social.url}
@@ -113,7 +114,7 @@
 							/>
 						</a>
 					{/each}
-				</div>
+				</div> -->
 			</div>
 
 			<!-- Diagonaler Übergang -->
@@ -188,7 +189,7 @@
 	<footer class="border-t border-foreground/10 bg-gray-light py-8">
 		<div class="mx-auto flex max-w-7xl flex-col items-center gap-4 px-4 sm:flex-row sm:justify-between sm:px-6 lg:px-16">
 			<div class="flex items-center gap-3">
-				<img src="/images/logo.svg" alt="SV Koweg e.V." class="h-auto w-[60px]" />
+				<img src="/images/koweg-logo.png" alt="SV Koweg e.V." class="h-auto w-[60px]" />
 				<span class="font-heading text-sm font-semibold text-foreground/70"
 					>SV Koweg Görlitz e.V.</span
 				>
