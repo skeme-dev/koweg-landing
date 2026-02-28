@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@theme {
+	--font-heading: 'Quicksand', sans-serif;
+	--font-sans: 'Quicksand', sans-serif;
+
+	--color-accent: #161a4e;
+	--color-accent-soft: color-mix(in srgb, #161a4e, white 20%);
+	--color-accent-light: color-mix(in srgb, #161a4e, white 90%);
+	--color-background: #ffffff;
+	--color-foreground: #000000;
+	--color-gray-light: #F5F8FB;
+	--color-gray-muted: #A5B0BD;
+}
